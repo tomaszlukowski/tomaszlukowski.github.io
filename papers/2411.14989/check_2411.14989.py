@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2411.14989
 R. Glew, T. Lukowski, "Positive and Negative Ladders in Loop Space"
 

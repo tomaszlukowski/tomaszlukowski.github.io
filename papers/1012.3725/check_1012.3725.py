@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:1012.3725
 M. de Leeuw, T. Lukowski, "Twist operators in N=4 beta-deformed theory"
 

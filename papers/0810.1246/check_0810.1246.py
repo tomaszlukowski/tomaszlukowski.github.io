@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0810.1246
 T. Lukowski, O. Ohlsson Sax,
 "Finite size giant magnons in the SU(2) x SU(2) sector of AdS_4 x CP^3"

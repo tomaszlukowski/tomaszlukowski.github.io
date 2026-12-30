@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2502.17564
 R. Glew, T. Lukowski, "Amplitubes: Graph Cosmohedra"
 

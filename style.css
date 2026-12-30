@@ -167,3 +167,7 @@ header.site nav { display: flex; gap: 1.5rem; }
 .cv-row > :first-child { color: var(--muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 40rem) { .cv-row { grid-template-columns: 1fr; } header.site .wrap { flex-wrap: wrap; } }
 @media print { header.site { display: none; } main { padding: 0; } }
+
+header.site a.nav[aria-current] { color: var(--text); font-weight: 600; }
+footer.site { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+footer.site .wrap { padding-block: 1.25rem; }

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2306.07312
 T. Lukowski, J. Stalknecht, "Momentum Amplituhedron for N=6 Chern-Simons-Matter Theory:
 Scattering Amplitudes from Configurations of Points in Minkowski Space"

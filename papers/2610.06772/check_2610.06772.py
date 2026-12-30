@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2610.06772
 "de Sitter Wavefunction from Quadrangular Polylogarithms: Polygon Graphs"
 by L. Ferro, T. Lukowski, S. Paranjape, L. Ren, M. Spradlin, A. Volovich, H.-C. Weng and Y.-Q. Zhang.

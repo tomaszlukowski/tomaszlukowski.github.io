@@ -1,4 +1,5 @@
 (* ::Package:: *)
+(* SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski *)
 
 (* =====================================================================
    Checks for arXiv:1005.3261

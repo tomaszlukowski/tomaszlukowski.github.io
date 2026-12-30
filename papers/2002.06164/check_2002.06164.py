@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2002.06164
 T. Lukowski, M. Parisi, L. K. Williams, "The positive tropical Grassmannian, the hypersimplex,
 and the m=2 amplituhedron"

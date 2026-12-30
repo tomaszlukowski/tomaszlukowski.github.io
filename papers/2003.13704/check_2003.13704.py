@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2003.13704
 L. Ferro, T. Lukowski, R. Moerman, "From Momentum Amplituhedron Boundaries to
 Amplitude Singularities and Back"

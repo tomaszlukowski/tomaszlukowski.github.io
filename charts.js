@@ -20,14 +20,22 @@ function focusOn(el) {
     for (const m of svg.querySelectorAll('.mark')) m.classList.toggle('near', near.has(m.dataset.id));
   }
 }
-const hide = () => { tip.hidden = true; focusOn(null); };
+let tapped = null; // mark whose details were opened by touch
+const hide = () => { tip.hidden = true; tapped = null; focusOn(null); };
+const isTouch = e => e.pointerType === 'touch';
 for (const el of document.querySelectorAll('.mark')) {
-  el.addEventListener('pointerenter', e => { focusOn(el); show(el, e.clientX, e.clientY); });
-  el.addEventListener('pointermove', e => show(el, e.clientX, e.clientY));
-  el.addEventListener('pointerleave', hide);
+  el.addEventListener('pointerenter', e => { if (isTouch(e)) return; focusOn(el); show(el, e.clientX, e.clientY); });
+  el.addEventListener('pointermove', e => { if (!isTouch(e)) show(el, e.clientX, e.clientY); });
+  el.addEventListener('pointerleave', e => { if (!isTouch(e)) hide(); });
+  el.addEventListener('click', e => {
+    if (!isTouch(e) || tapped === el) return;
+    e.preventDefault();
+    focusOn(el); show(el, e.clientX, e.clientY); tapped = el;
+  });
   el.addEventListener('focus', () => { const b = el.querySelector('.dot, .hit').getBoundingClientRect(); focusOn(el); show(el, b.right, b.top + b.height / 2); });
   el.addEventListener('blur', hide);
 }
+addEventListener('pointerdown', e => { if (isTouch(e) && !e.target.closest?.('.mark')) hide(); });
 addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
 addEventListener('scroll', hide, { passive: true });
 

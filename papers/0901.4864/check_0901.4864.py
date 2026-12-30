@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0901.4864
 M. Beccaria, V. Forini, T. Lukowski, S. Zieme, "Twist-three at five loops, Bethe Ansatz and wrapping"
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0906.4062
 Z. Bajnok, A. Hegedus, R. A. Janik, T. Lukowski, "Five loop Konishi from AdS/CFT"
 

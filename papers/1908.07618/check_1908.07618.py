@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:1908.07618
 T. Lukowski, M. Parisi, M. Spradlin, A. Volovich,
 "Cluster Adjacency for m=2 Yangian Invariants"

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2002.07146
 T. Lukowski, R. Moerman, "Boundaries of the Amplituhedron with amplituhedronBoundaries"
 

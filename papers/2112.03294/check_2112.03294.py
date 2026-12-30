@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2112.03294
 T. Lukowski, R. Moerman, J. Stalknecht, "On the geometry of the orthogonal momentum
 amplituhedron"

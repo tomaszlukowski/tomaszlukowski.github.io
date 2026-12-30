@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0804.4295
 R. A. Janik, T. Lukowski, "From nesting to dressing"
 

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2603.09965
 "Generalised cluster adjacency for cosmology"
 by M. Capuano, L. Ferro, T. Lukowski, A. Palazio and Y.-Q. Zhang.

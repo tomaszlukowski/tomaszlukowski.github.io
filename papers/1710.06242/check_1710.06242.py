@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:1710.06242
 J. Henriksson, T. Lukowski, "Perturbative Four-Point Functions from the
 Analytic Conformal Bootstrap"

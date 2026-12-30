@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2407.12906
 L. Ferro, R. Glew, T. Lukowski, J. Stalknecht, "The Two-loop MHV Momentum Amplituhedron
 from Fibrations of Fibrations"

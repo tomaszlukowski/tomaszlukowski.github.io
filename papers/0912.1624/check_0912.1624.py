@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0912.1624
 T. Lukowski, A. Rej, V. N. Velizhanin, "Five-Loop Anomalous Dimension of Twist-Two Operators"
 

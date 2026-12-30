@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0811.4448
 Z. Bajnok, R. A. Janik, T. Lukowski, "Four loop twist two, BFKL, wrapping and strings"
 

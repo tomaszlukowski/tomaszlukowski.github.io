@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2612.23147
 "Laurent Phenomenon Algebras for Cosmology"
 by M. Capuano, L. Ferro, T. Lukowski, A. Palazio and Y.-Q. Zhang.

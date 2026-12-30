@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """
 Checks for arXiv:1805.01301
 L. Ferro, T. Lukowski, M. Parisi,

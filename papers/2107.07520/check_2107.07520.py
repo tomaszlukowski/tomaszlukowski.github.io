@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2107.07520
 T. Lukowski, J. Stalknecht, "The hypersimplex canonical forms and the momentum
 amplituhedron-like logarithmic forms"

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2512.14859
 "Cosmology meets cluster algebra"
 by M. Capuano, L. Ferro, T. Lukowski and A. Palazio.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:2605.06542
 "De Sitter wavefunction from quadrangular polylogarithms: chain graphs"
 by L. Ferro, T. Lukowski, L. Ren, M. Spradlin, A. Volovich, H.-C. Weng and Y.-Q. Zhang.

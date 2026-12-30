@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT -- Copyright (c) 2026 Tomasz Lukowski
 """Checks for arXiv:0801.4463
 M. P. Heller, R. A. Janik, T. Lukowski,
 "A new derivation of Luscher F-term and fluctuations around the giant magnon"
