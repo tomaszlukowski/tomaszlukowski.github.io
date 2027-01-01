@@ -193,3 +193,9 @@ header.site .wrap > a[aria-current] { text-decoration: none; }
 .latest li { padding: 1rem 0; border-top: 1px solid var(--line); }
 .latest p { margin: .25rem 0 0; max-width: 44rem; }
 @media (max-width: 40rem) { .guide > div, .topics li { grid-template-columns: 1fr; } }
+
+/* projects */
+.projects h2 { margin: 2rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.projects h2 + p { margin: .15rem 0 0; color: var(--muted); }
+.projects h2 + p em { font-style: normal; }
+.projects h2 + p + p { margin: .4rem 0 0; }
