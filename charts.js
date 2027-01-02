@@ -22,6 +22,7 @@ function focusOn(el) {
 }
 let tapped = null; // mark whose details were opened by touch
 const hide = () => { tip.hidden = true; tapped = null; focusOn(null); };
+const showAt = el => { const b = el.querySelector('.dot, .hit').getBoundingClientRect(); focusOn(el); show(el, b.right, b.top + b.height / 2); };
 const isTouch = e => e.pointerType === 'touch';
 for (const el of document.querySelectorAll('.mark')) {
   el.addEventListener('pointerenter', e => { if (isTouch(e)) return; focusOn(el); show(el, e.clientX, e.clientY); });
@@ -32,12 +33,13 @@ for (const el of document.querySelectorAll('.mark')) {
     e.preventDefault();
     focusOn(el); show(el, e.clientX, e.clientY); tapped = el;
   });
-  el.addEventListener('focus', () => { const b = el.querySelector('.dot, .hit').getBoundingClientRect(); focusOn(el); show(el, b.right, b.top + b.height / 2); });
+  el.addEventListener('focus', () => showAt(el));
   el.addEventListener('blur', hide);
 }
 addEventListener('pointerdown', e => { if (isTouch(e) && !e.target.closest?.('.mark')) hide(); });
 addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
-addEventListener('scroll', hide, { passive: true });
+// moving to a mark with the keyboard can scroll the page; the details then follow the mark
+addEventListener('scroll', () => { const el = document.activeElement; if (!tip.hidden && el?.matches('.mark:focus-visible')) showAt(el); else hide(); }, { passive: true });
 
 const copy = document.getElementById('copy-bib');
 copy?.addEventListener('click', async () => {
