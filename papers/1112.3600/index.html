@@ -4,6 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baxter Operators and Hamiltonians for 'nearly all' Integrable Closed gl(n) Spin Chains</title>
+<script>{
+const system = matchMedia('(prefers-color-scheme: dark)'), root = document.documentElement;
+let chosen;
+const apply = () => {
+  try { chosen = localStorage.getItem('theme') || ''; } catch {}
+  if (chosen) root.dataset.theme = chosen; else delete root.dataset.theme;
+  const button = document.getElementById('theme');
+  if (button) { button.hidden = false; button.setAttribute('aria-pressed', chosen ? chosen === 'dark' : system.matches); }
+};
+apply();
+system.addEventListener('change', apply);
+for (const e of ['DOMContentLoaded', 'pageshow', 'storage']) addEventListener(e, apply);
+addEventListener('click', e => {
+  if (!e.target.closest('#theme')) return;
+  const dark = !(chosen ? chosen === 'dark' : system.matches);
+  chosen = dark === system.matches ? '' : dark ? 'dark' : 'light';
+  try { if (chosen) localStorage.setItem('theme', chosen); else localStorage.removeItem('theme'); } catch {}
+  apply();
+});
+}</script>
 <meta name="description" content="Earlier papers of this series built Q-operators for chains with the simplest kind of spin at each site. This one allows any highest weight representation. It also answers a practical question:">
 <link rel="canonical" href="https://tomaszlukowski.online/papers/1112.3600/">
 <meta property="og:type" content="website">
@@ -19,7 +39,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site"><div class="wrap"><a href="../../index.html">Tomasz Łukowski</a><nav><a class="nav" href="../../papers.html" aria-current="true">All papers</a><a class="nav" href="../../overview.html">Overview</a><a class="nav" href="../../projects.html">Projects</a><a class="nav" href="../../cv.html">CV</a></nav></div></header>
+<header class="site"><div class="wrap"><a href="../../index.html">Tomasz Łukowski</a><nav><a class="nav" href="../../papers.html" aria-current="true">All papers</a><a class="nav" href="../../overview.html">Overview</a><a class="nav" href="../../projects.html">Projects</a><a class="nav" href="../../cv.html">CV</a></nav><button type="button" id="theme" aria-label="Dark mode" title="Switch between light and dark" hidden><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button></div></header>
 <main class="wrap" id="main" tabindex="-1">
 <div class="paper-head"><div>
 <h1>Baxter Operators and Hamiltonians for 'nearly all' Integrable Closed <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="fraktur">g</mi><mi mathvariant="fraktur">l</mi></mrow><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathfrak{gl}(n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathfrak">gl</span></span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> Spin Chains</h1>
