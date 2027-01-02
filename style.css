@@ -229,6 +229,9 @@ header.site .wrap > a[aria-current] { text-decoration: none; }
 .guide > div { display: grid; grid-template-columns: 10rem 1fr; gap: 0 1.5rem; padding: .9rem 0; border-top: 1px solid var(--line); }
 .guide dt { font-weight: 600; }
 .guide dd { margin: 0; max-width: var(--measure); }
+.start { margin-top: 1rem; }
+.start p { margin: 0; }
+.start p + p { margin-top: .75rem; }
 .topics li { display: grid; grid-template-columns: 1fr 20rem; gap: .25rem 2.5rem; align-items: center; padding: 1rem 0; border-top: 1px solid var(--line); }
 .topics h3 { margin: 0; font-size: 1.15rem; }
 .topics p { margin: .1rem 0 0; }
